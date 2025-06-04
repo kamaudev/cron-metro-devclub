@@ -1,21 +1,29 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
     <title>Cronômetro</title>
-</head>
-<body>
+  </head>
+  <body>
     <div class="cronometro-container">
-        <h1>Cronômetro</h1>
-        <div class="cronometro-display">00:00:00</div>
-        <div class="cronometro-controls">
-            <button class="cronometro-start" onclick="iniciar()">Iniciar</button>
-            <button class="cronometro-stop" onclick="parar()">Parar</button>
-            <button class="cronometro-reset" onclick="reiniciar()">Reiniciar</button>
-        </div>
+      <h1>Cronômetro</h1>
+      <div class="cronometro-display">00:00:00</div>
+      <div class="cronometro-controls">
+        <button class="cronometro-start" onclick="iniciar()">Iniciar</button>
+        <button class="cronometro-stop" onclick="parar()">Parar</button>
+        <button class="cronometro-reset" onclick="reiniciar()">
+          Reiniciar
+        </button>
+      </div>
     </div>
-</body>
-<script src="./script.js"></script>
+  </body>
+  <script src="./script.js"></script>
 </html>
