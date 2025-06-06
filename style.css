@@ -19,13 +19,17 @@ body {
   border-radius: 50%;
   background-color: #323130;
   border: 10px solid #504f4e;
+   color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 .cronometro-container:hover{
     background: linear-gradient(135deg, #1a1a1a, #333);
     box-shadow: 0 0 20px rgba(255, 149, 0, 0.5);
 }
-
-/*h1 {
+h1 {
     font-size: 4rem;
     text-align: center;
     margin-bottom: 20px;
