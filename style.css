@@ -14,7 +14,7 @@ body {
     height: 100vh;
 }
 .cronometro-container {
-  width: 40vw;
+  width: 50vw;
   height: 80vh;
   border-radius: 50%;
   background-color: #323130;
@@ -59,6 +59,25 @@ button:hover {
     transform: scale(1.05);
      box-shadow: 4px 4px 20px rgba(255, 149, 0, 0.5);
 }
-
+@media (max-width: 768px) {
+    .cronometro-container {
+        width: 95vw;
+        height: 45vh;
+    }
+    h1 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+    .cronometro-display {
+        font-size: 1.4rem;
+        padding: 15px;
+    }
+    button {
+        font-size: .8rem;
+        padding: 8px 16px;
+        margin: 4px 2.5px 0 4px;
+    }
+}
 
 
